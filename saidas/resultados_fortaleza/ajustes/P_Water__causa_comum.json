@@ -1,0 +1,32 @@
+{
+  "n": 141,
+  "ate": NaN,
+  "half_width": NaN,
+  "ci_low": NaN,
+  "ci_high": NaN,
+  "significativo": false,
+  "pulado": "menos de 200 blocos com P_Water > 0",
+  "segundos": 0.0,
+  "key": "c738cc05541c",
+  "tratamento": "P_Water",
+  "variante": "causa_comum",
+  "covariaveis": [
+    "P_Tree",
+    "P_Grass",
+    "P_Crop",
+    "P_Bare",
+    "P_Bld",
+    "Area",
+    "Peri",
+    "SI",
+    "AOD",
+    "DEM",
+    "DTC",
+    "Lon",
+    "Lat",
+    "BH",
+    "BHsd",
+    "TH",
+    "NTL"
+  ]
+}

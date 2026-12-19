@@ -1,0 +1,35 @@
+# --- Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- Segredos e credenciais (nunca publicar)
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*service-account*.json
+*service_account*.json
+.config/
+earthengine/
+
+# --- Cópias de trabalho locais
+backup_*/
+
+# --- Cache da rodada (regenerado pelo notebook; ~45 MB)
+saidas/cache/
+
+# --- Dados de entrada brutos (grandes ou de terceiros: ver README, seção "Dados de entrada")
+# Mantém apenas os LEIA-ME de cada pasta.
+dados_entrada/**/*
+!dados_entrada/**/
+!dados_entrada/**/LEIA-ME*.txt
+
+# --- Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

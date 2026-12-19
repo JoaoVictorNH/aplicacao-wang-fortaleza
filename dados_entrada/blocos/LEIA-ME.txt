@@ -1,0 +1,5 @@
+Quarteirões de Fortaleza de Tang et al. (2025), conjunto MSDCW:
+https://figshare.com/articles/dataset/MSDCW_Dataset_and_Code/26021314
+
+Aqui fica o nível L5 ("Brazil_Fortaleza_L5", shapefile, EPSG:4326, só a coluna 'index'), o mesmo nível
+usado em Pequim. O arquivo tem 22.868 quarteirões; dentro do limite municipal entram 16.896.

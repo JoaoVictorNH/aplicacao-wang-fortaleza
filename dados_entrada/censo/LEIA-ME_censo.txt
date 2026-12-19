@@ -1,0 +1,11 @@
+Coloque aqui os DOIS arquivos do IBGE (Censo 2022) para a covariável RENDA:
+
+1. Tabela de renda por setor: Agregados_por_setores_renda_responsavel_BR_..._csv.zip
+   (ftp.ibge.gov.br > Censos > Censo_Demografico_2022 > Agregados_por_Setores_Censitarios_Rendimento_do_Responsavel)
+   Pode deixar o .zip como veio. O nome precisa conter "renda", "rendimento" ou "agregado".
+
+2. Malha de setores censitários 2022 do Ceará (ex.: CE_setores_CD2022.zip ou .gpkg)
+   (ibge.gov.br > Geociências > Organização do território > Malhas territoriais > Malhas de setores censitários)
+   O nome NÃO pode conter "renda", "rendimento" nem "agregado".
+
+Detalhes: LEIA-ME_covariaveis_extra.md, na pasta principal.

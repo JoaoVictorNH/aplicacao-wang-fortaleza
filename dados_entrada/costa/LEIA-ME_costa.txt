@@ -1,0 +1,3 @@
+OPCIONAL. Linha de costa do OpenStreetMap (natural=coastline) recortada para Fortaleza, em .gpkg, .shp ou .geojson.
+Se houver arquivo aqui, ele substitui o mar detectado no WorldCover para calcular DMAR (distância ao mar).
+Deixe vazia se o mapa F1b_covariaveis_extra.png estiver correto.

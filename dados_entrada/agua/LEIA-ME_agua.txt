@@ -1,0 +1,3 @@
+OPCIONAL. Rios e lagoas do OpenStreetMap (waterway=river|stream|canal e natural=water), em .gpkg, .shp ou .geojson.
+Se houver arquivos aqui, eles são SOMADOS à água do WorldCover para calcular DAGUA (distância à água interior).
+Útil se rios estreitos (Cocó, Maranguapinho) faltarem no mapa F1b_covariaveis_extra.png.

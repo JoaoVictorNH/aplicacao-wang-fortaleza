@@ -1,0 +1,3 @@
+Obrigatório. Prédios com altura do Global Building Atlas (GBA), em GeoParquet:
+  w040_n00_w035_s05.parquet  (tile de 40°O a 35°O e 0° a 5°S, que contém Fortaleza inteira)
+O notebook lê só os prédios que tocam a área (~890 mil) e detecta a coluna de altura ("height").
